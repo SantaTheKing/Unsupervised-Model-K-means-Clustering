@@ -1,0 +1,21 @@
+# Archivos de Python
+_pycache_/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+env/
+venv/
+
+# Archivos de Jupyter Notebook checkpoint
+.ipynb_checkpoints
+
+# Datos grandes o sensibles (ajusta según tu proyecto)
+*.xlsx
+
+# Archivos de configuración del editor (VS Code)
+.vscode/
+
+# Archivos temporales y logs
+*.log
+*.tmp
